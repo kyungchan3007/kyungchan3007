@@ -212,8 +212,6 @@
 
 `Next.js` `TypeScript` `Cloudflare Workers` `AI Harness` `SEO`
 
-[🔗 Repository](https://github.com/kyungchan3007/SAJU) · [📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3eddeddc12a7816f8fbde6e66271905a)
-
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
 <br/>
