@@ -22,8 +22,6 @@
   - 🔬 **공부** · [ticketing-study](https://github.com/kyungchan3007/ticketing-study) — 콘서트 좌석 예매를 처음부터 다시 만들며 현업 에이전트 설계 복기 (동시성 · 멱등성 · 중복 요청)
   - 🧰 **정리** · [harness-template](https://github.com/kyungchan3007/harness-template) — 효과가 확인된 것만 모은 공개 템플릿
 
-  → 📘 [공부 기록 · AI Harness](https://shaded-badger-c05.notion.site/AI-Harness-3d8deddc12a78072aecad454dbd0eef5)
-
 <br/>
 
 ## 🚀 지금 운영 중인 프로젝트
