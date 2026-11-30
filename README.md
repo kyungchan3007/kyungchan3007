@@ -64,7 +64,6 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/📘_Portfolio-자세히_보기-000000?style=for-the-badge)](https://shaded-badger-c05.notion.site/3eddeddc12a780dbb9c0f01397268ec7)
 
 <br/>
 
