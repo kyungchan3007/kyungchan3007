@@ -93,8 +93,6 @@
 
 `Next.js` `TypeScript` `Zustand` `TanStack Query` `MSW` `AI Harness` `OpenAPI` `Zod`
 
-[📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3f1deddc12a780f0b723fa6e8828f890)
-
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
 ---
@@ -112,8 +110,6 @@
 - 🚨 S3 · Athena 오류 분석 + Slack 알림으로 오류 인지 **3일~1주 → 당일**
 
 `React` `Zustand` `TanStack Query` `Node.js` `AWS IoT` `Lambda` `DynamoDB` `S3` `Athena`
-
-[📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3f1deddc12a78001a390c0134a350e5b)
 
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
@@ -133,8 +129,6 @@
 - ✅ PR마다 SonarQube · Vitest · Playwright 품질 게이트 실행
 
 `Next.js` `SSR` `SSE` `Web Worker` `Zustand` `TanStack Query` `MSW` `SonarQube` `Playwright`
-
-[📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3f0deddc12a780fdb08eef9a43b86d51)
 
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
@@ -175,7 +169,7 @@
 
 `Expo` `React Native` `TypeScript` `NestJS` `Prisma` `Skia` `Zod` `Turborepo` `AI Harness`
 
-[🔗 Repository](https://github.com/kyungchan3007/clause-lens) · [📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3eddeddc12a781269cc2e96862e1e4b1)
+[🔗 Repository](https://github.com/kyungchan3007/clause-lens)
 
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
@@ -193,7 +187,7 @@
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind v4` `Zod` `Storybook` `Playwright`
 
-[🌐 사이트](https://day-ro.com) · [📷 Instagram](https://www.instagram.com/dayro_app/) · [🔗 Repository](https://github.com/kyungchan3007/day-ro-public) · [📘 Notion에서 자세히 보기](https://shaded-badger-c05.notion.site/3eddeddc12a781ba8edef14ffe598e67)
+[🌐 사이트](https://day-ro.com) · [📷 Instagram](https://www.instagram.com/dayro_app/) · [🔗 Repository](https://github.com/kyungchan3007/day-ro-public)
 
 <sub>[⬆ 목록으로](#portfolio-top)</sub>
 
